@@ -391,12 +391,30 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Video 19",
             text: "My today's driver"
         },
-           {
+         {
             type: "video",
             file: "videos/vid20.mp4",
             title: "Video 20",
             text: "You only know my love"
-        }
+        },
+       {
+            type: "video",
+            file: "videos/vid21.mp4",
+            title: "Video 21",
+            text: "My master chief"
+        },
+       {
+            type: "video",
+            file: "videos/vid22.mp4",
+            title: "Video 22",
+            text: "Night rides with moon sighting"
+        },
+       {
+            type: "video",
+            file: "videos/vid23.mp4",
+            title: "Video 23",
+            text: "Night rides with moon sighting"
+        },
 
     ];
 
