@@ -228,7 +228,35 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Memory 29",
             text: "Padagat with you🌿❤️"
         },
-
+       
+       {
+            type: "image",
+            file: "photos/photo30.jpeg",
+            title: "Memory 30",
+            text: "Laag Gingoog Plaza watching christmass decor"
+        },
+       
+       {
+            type: "image",
+            file: "photos/photo32.jpeg",
+            title: "Memory 32",
+            text: "Claveria moon seing with fogs"
+        },
+       
+      {
+            type: "image",
+            file: "photos/photo33.jpeg",
+            title: "Memory 33",
+            text: "7/11 with unexpected couple outfit"
+        },
+      {
+            type: "image",
+            file: "photos/photo34.jpeg",
+            title: "Memory 34",
+            text: "Laba with you❤️"
+        },
+       
+       
 
         // ================= VIDEO MEMORIES =================
 
