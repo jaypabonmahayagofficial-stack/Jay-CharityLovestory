@@ -427,6 +427,12 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Video 23",
             text: "Night rides with moon sighting"
         },
+      {
+            type: "video",
+            file: "videos/vid24.mp4",
+            title: "Video 24",
+            text: "I love you so much my Master Chief😘❤️😍😁"
+        },
 
     ];
 
