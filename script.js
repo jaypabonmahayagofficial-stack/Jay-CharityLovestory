@@ -255,6 +255,18 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Memory 34",
             text: "Laba with you❤️"
         },
+             {
+            type: "image",
+            file: "photos/photo35.jpeg",
+            title: "Memory 35",
+            text: "Your barber❤️"
+        },
+         {
+            type: "image",
+            file: "photos/photo36.jpeg",
+            title: "Memory 36",
+            text: "The day I gave you our couple ring at the place where our first date❤️"
+        },
        
        
 
